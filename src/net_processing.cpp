@@ -29,6 +29,7 @@
 #include <util.h>
 #include <utilmoneystr.h>
 #include <utilstrencodings.h>
+#include <array>
 
 #if defined(NDEBUG)
 # error "Maza cannot be compiled without assertions."
