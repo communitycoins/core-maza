@@ -10,6 +10,7 @@
 
 #include <functional>
 #include <memory>
+using namespace boost::placeholders;
 
 class CBlock;
 class CBlockIndex;
