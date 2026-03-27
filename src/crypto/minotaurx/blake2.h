@@ -85,6 +85,7 @@ extern "C" {
     uint8_t  buf[2 * BLAKE2S_BLOCKBYTES];
     size_t   buflen;
     uint8_t  last_node;
+    uint8_t  _pad[7];
   } blake2s_state ;
 
   ALIGN( 64 ) typedef struct __blake2b_state
@@ -95,6 +96,7 @@ extern "C" {
     uint8_t  buf[2 * BLAKE2B_BLOCKBYTES];
     size_t   buflen;
     uint8_t  last_node;
+    uint8_t  _pad[23];
   } blake2b_state;
 
   typedef struct __blake2sp_state
